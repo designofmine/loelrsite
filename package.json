@@ -1,0 +1,10 @@
+{
+  "name": "loelrsite-loelr-netlify",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo \"no build\"",
+    "start": "netlify dev",
+    "test:function": "node test-invoke.js"
+  },
+  "dependencies": {}
+}

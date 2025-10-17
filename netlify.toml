@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"          # ubah jika project lo punya build step
+  functions = "netlify/functions"
+  publish = "public"                 # ganti sesuai output site (set "." jika cuma functions)
+
+[dev]
+  functions = "netlify/functions"
+
+[context.production.environment]
+  NODE_VERSION = "18"
